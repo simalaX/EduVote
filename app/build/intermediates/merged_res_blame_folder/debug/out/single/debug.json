@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xxxhdpi_vote_foreground.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xxxhdpi/vote_foreground.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-hdpi_vote_round.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-hdpi/vote_round.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-hdpi_vote_foreground.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-hdpi/vote_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xxhdpi_vote.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xxhdpi/vote.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-mdpi_vote.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-mdpi/vote.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xhdpi_vote_round.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xhdpi/vote_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xxxhdpi_vote.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xxxhdpi/vote.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\drawable_ic_vote_splash.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\drawable\\ic_vote_splash.xml"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xhdpi_vote_foreground.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xhdpi/vote_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-mdpi_vote_foreground.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-mdpi/vote_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xxxhdpi_vote_round.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xxxhdpi/vote_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xxhdpi_vote_round.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xxhdpi/vote_round.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xxhdpi_vote_foreground.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xxhdpi/vote_foreground.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-hdpi_vote.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-hdpi/vote.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-merged_res-71:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.simatra.eduvote.app-main-73:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-anydpi-v26_vote_round.xml.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-anydpi-v26/vote_round.xml"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-anydpi-v26_vote.xml.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-anydpi-v26/vote.xml"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-xhdpi_vote.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-xhdpi/vote.webp"
+    },
+    {
+        "merged": "com.simatra.eduvote.app-merged_res-71:/mipmap-mdpi_vote_round.webp.flat",
+        "source": "com.simatra.eduvote.app-main-73:/mipmap-mdpi/vote_round.webp"
+    }
+]

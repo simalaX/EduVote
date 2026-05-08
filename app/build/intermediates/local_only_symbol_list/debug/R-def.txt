@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color navy
+color vote_background
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_vote_splash
+mipmap ic_launcher
+mipmap ic_launcher_round
+mipmap vote
+mipmap vote_foreground
+mipmap vote_round
+string app_name
+style Theme.EduVote
+style Theme.EduVote.SplashScreen

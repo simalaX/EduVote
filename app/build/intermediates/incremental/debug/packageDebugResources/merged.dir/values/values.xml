@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#F0A500</color>
+    <color name="navy">#0A0F1E</color>
+    <color name="vote_background">#FFFFFF</color>
+    <color name="white">#F8F9FF</color>
+    <string name="app_name">Students E voting System</string>
+    <style name="Theme.EduVote" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/navy</item>
+    </style>
+    <style name="Theme.EduVote.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_vote_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.EduVote</item>
+    </style>
+</resources>
